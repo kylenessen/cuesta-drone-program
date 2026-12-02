@@ -66,14 +66,7 @@ Objective 1: Curriculum. AERO 100 (Basic UAV Operator) is planned for Fall 2027,
 
 Objective 2: Recruitment and Retention. Recruit and retain students in the pathway through tiered scholarships modeled on the 2018 project and wrap-around services such as tutoring, basic needs, and College Hour activities to build community. Baselines: Ag Business AS-T degrees averaged about 17 a year from 2022 to 2026; Cuesta's fall-to-spring persistence for degree/transfer students is 69%; and dual enrollment in Agriculture courses was 78 students in Fall 2025.
 
-Objective 3: Faculty Preparation. By June 30, 2028, before AERO 162 launches, 2 faculty (Kyle Nessen and a second faculty member to be determined) will hold the FAA Part 107 Remote Pilot Certificate, the California QAC/QAL pesticide applicator license, and the Unmanned Pest Control Aircraft Pilot certificate, completing any credentials not already earned. Four faculty will engage with employers and industry at least once a year through site visits, conferences or trainings.
-
-<!-- plato:thread id=n14 type=agent on="FAA Part 107 Remote Pilot Certificate"
-[Kyle Nessen, 2026-12-02] I already have this, so I wonder if we should make some language that says they will complete if they don't have it already. Whatever.
-[Antigravity, 2026-12-02] Updated wording so faculty earn any credentials they do not already hold rather than repeating certifications already held.
-[Kyle Nessen, 2026-12-02] This is a very clunky sentence. I would like you to try again. You have holds appearing twice.
-[Antigravity, 2026-12-02] Rewrote the sentence to lead with "will hold" once and end with ", completing any credentials not already earned."
--->
+Objective 3: Faculty Preparation. By June 30, 2028, before AERO 162 launches, 2 faculty (Kyle Nessen and a second faculty member to be determined) will hold the FAA Part 107 Remote Pilot Certificate, the California QAC/QAL pesticide applicator license, and the Unmanned Pest Control Aircraft Pilot certificate, completing any credentials not already held. Four faculty will engage with employers and industry at least once a year through site visits, conferences or trainings.
 
 <!-- plato:thread id=n15 type=human on="California QAC/QAL pesticide applicator license"
 [Kyle Nessen, 2026-12-02] My understanding was that the applicator license content would be handled in the ag side of classes. Our drone program would focus on the mission planning and use water only. Happy to discuss more if I’m misremembering.
@@ -146,11 +139,6 @@ Dr. Jason Curtis (Administrator) and Dr. David Kadanoff (administrative oversigh
 
 Course offerings are staggered to align with program readiness, equipment availability and workforce demand: AERO 100 launches in Fall 2027, followed by AERO 162 in Fall 2028. Year 1 is also used to develop employer partnerships and prepare faculty so that experiential learning is implemented in Years 2–4.
 
-<!-- plato:thread id=n20 type=agent on="AERO 100 launches in Fall 2027, followed by AERO 162 in Fall 2028."
-[Kyle Nessen, 2026-12-02] Do we even need to mention area 161? Like, we don't. It's not really relevant to the agriculture as far as I understand. And era 151, I'm on the fence about as well. The only reason to mention that is because of the beyond visual line of sight. And so, I think for this sentence, let's just focus on 100 and 162.
-[Antigravity, 2026-12-02] Simplified the sentence to focus strictly on AERO 100 (Fall 2027) and AERO 162 (Fall 2028). Good catch—AERO 161 (geospatial) isn't part of the agriculture pathway, and when updating the locked tables in Word (tbl4 here and tbl5 in section e), dropping 151 and 161 from the Fall 2027 rows will keep both tables aligned with the agriculture pathway.
--->
-
 <!-- plato:locked id=tbl4 kind=table
 | Phase | Milestone | Date | Obj. |
 | Start-up | Project begins; accounts and reporting set up | July 2027 | All |
@@ -169,11 +157,6 @@ Course offerings are staggered to align with program readiness, equipment availa
 # e. Products, Results, and Measurable Outcomes
 
 Products will include the Course Outline of Record for AERO 162, approved and offered by Fall 2028; the nine-unit UAS Agriculture Certificate of Specialization and agriculture electives within the Certificate of Achievement in UAS Technology; lab exercises, field exercises, assessments and safety procedures; 64 scholarships totaling \$52,000; at least 3 employer partnerships and a Cal Poly partnership agreement; and 2 faculty holding the Part 107, QAC/QAL and spray-pilot credentials. As a result, 60 students will enroll in AERO 162 and take part in field-based learning with employer partners, 44 will complete the certificate, and 8 will complete internships. Impact will be measured against what would be expected without the project: certificate completion against the 73% Agriculture course success baseline, recipients' persistence against the 69% college baseline and similar non-recipients, and the Hispanic share against the Fall 2025 baseline of 37.91%.
-
-<!-- plato:thread id=n19 type=agent on="approved and offered by Fall 2028"
-[Antigravity, 2026-12-02] Flagging that the locked evaluation table below (tbl5, row 1) also lists "AERO 100/151/161 by Fall 2027" and should be updated alongside tbl4 so AERO 151 and 161 are shown in Spring 2028 rather than Fall 2027.
-[Antigravity, 2026-12-02] Update per n20: better yet, drop 151/161 from tbl4 and tbl5 so both simply list AERO 100 in Fall 2027 and AERO 162 in Fall 2028.
--->
 
 <!-- plato:locked id=tbl5 kind=table
 | Evaluation question (baseline) | Target and weight | Data / analysis |
