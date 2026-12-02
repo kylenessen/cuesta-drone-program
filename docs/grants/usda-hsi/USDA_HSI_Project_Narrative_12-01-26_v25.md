@@ -23,11 +23,6 @@ The project advances the SLOCCCD Strategic Plan goals of Access (a dual enrollme
 
 Regional agriculture needs technicians who can keep pace with emerging agricultural technologies and tools, including uncrewed aerial systems (UAS), or drones, for uses as varied as pesticide and fertilizer application, plant monitoring, irrigation line monitoring, and aerial mapping for field and ranch management. The shift to precision agriculture requires a workforce skilled in autonomous systems and aerial data collection.
 
-<!-- plato:thread id=n12 type=agent on="application"
-[Kyle Nessen, 2026-12-02] application appears twice
-[Antigravity, 2026-12-02] Replaced "applications" with "uses" so "application" only appears once.
--->
-
 The project addresses four Educational Need Areas, in descending order of importance: (1) Curricula Design, Materials Development, and Library Resources: new curriculum for an agricultural technology pathway, including a proposed nine-unit UAS Agriculture Certificate of Specialization integrated with the Ag Business and Plant Science degree pathways (Bailey et al., 2015), and instructional technology including drones and sprayers; (2) Student Recruitment, Retention, Graduation, and/or Continuation into Higher Degrees: tiered scholarships based on the 2018 model and wrap-around services such as tutoring, basic needs and College Hour activities; (3) Faculty Preparation and Enhancement for Teaching: professional development in drone and agricultural technologies; and (4) Student Experiential Learning: hands-on learning with local employers.
 
 The project addresses all four Priority Need Areas. It attracts and supports the domestic pipeline by preparing students for agricultural technician and precision agriculture technician roles and for transfer to bachelor's programs in agriculture; it enhances the quality of postsecondary agricultural instruction by addressing employer demand for drone technology; it provides access to FANH careers through career fairs, guest speakers, site visits and internships with regional employers; and it aligns the efforts of HSIs through a partnership with Cal Poly, an emerging HSI.
@@ -67,12 +62,7 @@ The project supports the FANH discipline of agricultural sciences, including agr
 
 The project's four performance objectives align with its Educational Need Areas and the HSI program's Priority Need Areas and inform the evaluation plan (section f). Project years follow Cuesta's fiscal year, from Year 1 (July 1, 2027 – June 30, 2028) through Year 4 (July 1, 2030 – June 30, 2031). Annual targets for all objectives appear in the table below.
 
-Objective 1: Curriculum. AERO 100 (Basic UAV Operator, the program's introductory drone course) is planned for Fall 2027, and AERO 162 Drone Applications in Precision Agriculture will be approved and offered by Fall 2028. The proposed nine-unit UAS Agriculture Certificate of Specialization requires AERO 100, AERO 162, and either AGPS 242 (Introduction to Plant Science) or AGPS 250 (Introduction to Viticulture). A completer is a student who completes the certificate, counted in the year they enroll in AERO 162 at the 73% Agriculture course success rate reported in the 2018 application. By Year 4, 50% of enrollments are on an ADT transfer pathway in Ag Business or Plant Science, and the Agriculture Advisory Committee will review the curriculum each fall and spring.
-
-<!-- plato:thread id=n13 type=agent on="AERO 100" at=1
-[Kyle Nessen, 2026-12-02] Okay, we need to define this course so that it is clear as an introductory course.
-[Antigravity, 2026-12-02] Defined AERO 100 using its approved title from the College Council packet and identified it as the program's introductory drone course.
--->
+Objective 1: Curriculum. AERO 100 (Basic UAV Operator) is planned for Fall 2027, and AERO 162 Drone Applications in Precision Agriculture will be approved and offered by Fall 2028. The proposed nine-unit UAS Agriculture Certificate of Specialization requires AERO 100, AERO 162, and either AGPS 242 (Introduction to Plant Science) or AGPS 250 (Introduction to Viticulture). A completer is a student who completes the certificate, counted in the year they enroll in AERO 162 at the 73% Agriculture course success rate reported in the 2018 application. By Year 4, 50% of enrollments are on an ADT transfer pathway in Ag Business or Plant Science, and the Agriculture Advisory Committee will review the curriculum each fall and spring.
 
 Objective 2: Recruitment and Retention. Recruit and retain students in the pathway through tiered scholarships modeled on the 2018 project and wrap-around services such as tutoring, basic needs, and College Hour activities to build community. Baselines: Ag Business AS-T degrees averaged about 17 a year from 2022 to 2026; Cuesta's fall-to-spring persistence for degree/transfer students is 69%; and dual enrollment in Agriculture courses was 78 students in Fall 2025.
 
@@ -81,15 +71,11 @@ Objective 3: Faculty Preparation. By June 30, 2028, before AERO 162 launches, 2 
 <!-- plato:thread id=n14 type=agent on="FAA Part 107 Remote Pilot Certificate"
 [Kyle Nessen, 2026-12-02] I already have this, so I wonder if we should make some language that says they will complete if they don't have it already. Whatever.
 [Antigravity, 2026-12-02] Updated wording so faculty earn any credentials they do not already hold rather than repeating certifications already held.
+[Kyle Nessen, 2026-12-02] This is a very clunky sentence. I would like you to try again. You have holds appearing twice.
 -->
 
 <!-- plato:thread id=n15 type=human on="California QAC/QAL pesticide applicator license"
 [Kyle Nessen, 2026-12-02] My understanding was that the applicator license content would be handled in the ag side of classes. Our drone program would focus on the mission planning and use water only. Happy to discuss more if I’m misremembering.
--->
-
-<!-- plato:thread id=n16 type=agent on="Unmanned Pest Control Aircraft Pilot certificate"
-[Kyle Nessen, 2026-12-02] Let’s create a task in Hippo to research this
-[Antigravity, 2026-12-02] Created Hippo task bnxk1zq1ws ("Research agricultural drone regulatory credentials and program ownership for USDA HSI grant", high priority, status next) under USDA HSI grant covering this certificate along with the FAA and California DPR requirements flagged in n17. Also verified for n15 that the Oct 27 College Council packet specifies water-only spray instruction in AERO 162 and states it does not prepare students for state pesticide applicator exams.
 -->
 
 Objective 4: Experiential Learning and Employer Partnerships. Year 1 is used to develop at least 3 employer partnerships by June 30, 2028, including time to talk with growers, with on-site learning, internships or job shadowing implemented in Years 2–4; AERO 162 will integrate work-based learning. A partnership agreement with Cal Poly by September 30, 2027 will provide students with possible leadership opportunities and explore flight training at Cal Poly's site. Cal Poly's Geospatial Systems Research Laboratory has expressed interest in field demonstrations, experiential learning activities and data sharing, and the partnership could support transfer pathways to Cal Poly, an emerging Hispanic-Serving Institution.
@@ -127,11 +113,6 @@ Objective 4: Experiential Learning and Employer Partnerships. Year 1 is used to 
 
 Agriculture and AERO faculty will create the Course Outline of Record for AERO 162 to meet state standards for CTE and prepare students for FAA licensing and industry-specific “spray pilot” credentials. The UAS Agriculture certificate stacks into the 15-unit Certificate of Achievement in UAS Technology, which combines AERO 100, AERO electives, and interdisciplinary electives in geography, geology, plant science, art and film. The program addresses the regulatory requirements for agricultural drone work: FAA Part 107, Part 137 and the 44807 exemption; the California QAC/QAL exams and the Unmanned Pest Control Aircraft Pilot Certificate; and annual registration with the County Agricultural Commissioner (FAA, 2026).
 
-<!-- plato:thread id=n17 type=agent on="The program addresses the" to="Commissioner (FAA, 2026)."
-[Kyle Nessen, 2026-12-02] Let’s add this to the research task. I want to understand what each of these things are and what the drone program should own.
-[Antigravity, 2026-12-02] Added all of these regulatory requirements (FAA Part 107, Part 137, Section 44807 exemption, California DPR QAC/QAL exams, Unmanned Pest Control Aircraft Pilot Certificate, and County Agricultural Commissioner registration) to Hippo task bnxk1zq1ws to clarify what each requires and what the drone program versus Agriculture division should own.
--->
-
 ## Dual enrollment and recruitment
 
 <!-- plato:thread id=w2 type=human on="Dual enrollment and recruitment"
@@ -162,13 +143,6 @@ Dr. Jason Curtis (Administrator) and Dr. David Kadanoff (administrative oversigh
 
 # d. Timeline
 
-<!-- plato:thread id=n18 type=agent on="d. Timeline"
-[Kyle Nessen, 2026-12-02] This is more of a task related to Plato, which we should create in Hippo now. But the table views are a little janky. They get compressed too easily, so they're not really legible. And so I just want you to make a development task for Plato. That fixes table rendering. Yeah.
-[Kyle Nessen, 2026-12-02] I also need a new name for Plato. Let’s add that to the tasks as well
-[Kyle Nessen, 2026-12-02] Within here as well, I can't edit the table, so there's like another issue. But Arrow 151 and 161 are not offered in fall, and so I need to make that clearer to everybody.
-[Antigravity, 2026-12-02] Created three Hippo tasks under Plato: pjcfse09tt (fix table rendering), cct8sbjw0t (support editing/commenting on locked tables), and 9epsvn7zfb (choose a new name for Plato). Also clarified the staggered course schedule in the Timeline paragraph below so it is clear AERO 151 and 161 are not offered in Fall 2027 (they follow AERO 100 in Spring 2028). Because tbl4 here and tbl5 in section e are locked in Plato, add a human comment (or update those two cells directly in Word after export) so collaborators update "AERO 100, 151, 161" in Fall 2027 to AERO 100 in Fall 2027 and AERO 151/161 in Spring 2028.
--->
-
 Course offerings are staggered to align with program readiness, equipment availability and workforce demand: AERO 100 launches in Fall 2027, AERO 151 and AERO 161 follow later in Year 1 (Spring 2028, not Fall 2027), and AERO 162 launches in Fall 2028. Year 1 is also used to develop employer partnerships and prepare faculty so that experiential learning is implemented in Years 2–4.
 
 <!-- plato:locked id=tbl4 kind=table
@@ -184,6 +158,10 @@ Course offerings are staggered to align with program readiness, equipment availa
 | Evaluation | Student surveys; Institutional Research data; annual evaluation and NIFA reports | Each term; yearly | All |
 | Dissemination | PD presents at the annual HSI PD meeting; FLEX days, conferences | Yearly; Years 2–4 | All |
 | Close-out | Curriculum posted publicly; final evaluation and NIFA reports | 2031 | All |
+-->
+
+<!-- plato:thread id=n20 type=agent on=": AERO 100 launches in Fall" to="Fall 2028. Year 1 is also"
+[Kyle Nessen, 2026-12-02] Do we even need to mention area 161? Like, we don't. It's not really relevant to the agriculture as far as I understand. And era 151, I'm on the fence about as well. The only reason to mention that is because of the beyond visual line of sight. And so, I think for this sentence, let's just focus on 100 and 162.
 -->
 
 # e. Products, Results, and Measurable Outcomes
@@ -266,11 +244,6 @@ The independent evaluator, selected by competitive bid, will hold a doctorate in
 | 2 | Student Recruitment, Retention, Graduation, and/or Continuation into Higher Degrees | [TBD] |
 | 3 | Faculty Preparation and Enhancement for Teaching | [TBD] |
 | 4 | Student Experiential Learning | [TBD] |
--->
-
-<!-- plato:thread id=n11 type=agent on="Cost-effectiveness"
-[Kyle Nessen, 2026-12-02] I have not reviewed the whole document, but I need to walk away for a moment and I want to just flag this section as a new task in HIPPO to research costs associated with starting this program in terms of just equipment. In particular, I want to know how much do spraying drones cost? How much do various sensors' costs. Just gather as much information as possible, and then I can review. For you, the agent reading this, I want you to just create the task, and I will start it in a different session. Address the rest of the comments in here, and just know that I haven't reviewed everything yet.
-[Antigravity, 2026-12-02] Created Hippo task 1td26x1sjq ("Research agricultural drone and sensor equipment costs for USDA HSI grant") under the USDA HSI grant project (high priority, status next, linked from this document capture) covering spraying drones, agricultural sensors/payloads, supporting hardware/software, and NDAA/ASDA compliance against the $100,000-$155,000 Year 2 estimate.
 -->
 
 Equipment, software and course development are aligned with the phased course schedule. Year 2 purchases will support agriculture-focused instruction, including multispectral/thermal payload capability, data processing tools and spray operations equipment, estimated at \$100,000–\$155,000. The fleet strategy is intentionally diversified: a smaller number of training aircraft supplemented by mission-specific platforms reduces redundancy, increases student exposure to industry platforms, and keeps the program compliant with current and anticipated funding requirements. USDA funding will leverage Strong Workforce Program Round 10 (\$98,000), the SWP R11L Agriculture Expansion plan (\$125,488), and Perkins/CTEA (\$20,000–\$50,000).
