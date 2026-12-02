@@ -23,37 +23,11 @@ The project advances the SLOCCCD Strategic Plan goals of Access (a dual enrollme
 
 Regional agriculture needs technicians who can keep pace with emerging agricultural technologies and tools, including uncrewed aerial systems (UAS), or drones, for applications as varied as pesticide and fertilizer application, plant monitoring, irrigation line monitoring, and aerial mapping for field and ranch management. The shift to precision agriculture requires a workforce skilled in autonomous systems and aerial data collection.
 
-<!-- plato:thread id=n1 type=agent on="who can keep pace" to="or drones"
-[Kyle Nessen, 2026-12-02] Instead of leading with drone technology, it should be something like regional agricultural needs technicians who can keep up with emerging technologies or emerging tools, including drones, etc. So let's rework it in that spirit.
-[Antigravity, 2026-12-02] Reworked the opening to lead with technicians keeping pace with emerging agricultural technologies and tools, and introduced uncrewed aerial systems (UAS), or drones, here as noted in n5.
--->
-
-<!-- plato:thread id=n2 type=agent on="pesticide and fertilizer application"
-[Kyle Nessen, 2026-12-02] Pesticide and fertilizer applications?
-[Antigravity, 2026-12-02] Updated to "pesticide and fertilizer application" to cover both liquid spraying and granular spreading.
--->
-
-<!-- plato:thread id=n3 type=agent on="irrigation line monitoring"
-[Kyle Nessen, 2026-12-02] I think instead of data collection, which is kind of meaningless here, let's do something like irrigation monitoring or hint that we can work with irrigation lines using this technology.
-[Antigravity, 2026-12-02] Replaced "data collection" with "irrigation line monitoring" to reflect concrete sensor applications on irrigation infrastructure.
--->
-
-<!-- plato:thread id=n4 type=agent on="aerial mapping for field and ranch management"
-[Kyle Nessen, 2026-12-02] This one is kind of borderline. I'm not sure if it's actually useful or not, but maybe we can transform it into something good.
-[Antigravity, 2026-12-02] Replaced "farm and ranch planning" with "aerial mapping for field and ranch management" so it names a concrete drone workflow relevant to local vineyards, row crops, and rangeland. We can also trim it to a three-item list if you prefer.
+<!-- plato:thread id=n12 type=agent on="application" at=2
+[Kyle Nessen, 2026-12-02] application appears twice
 -->
 
 The project addresses four Educational Need Areas, in descending order of importance: (1) Curricula Design, Materials Development, and Library Resources: new curriculum for an agricultural technology pathway, including a proposed nine-unit UAS Agriculture Certificate of Specialization integrated with the Ag Business and Plant Science degree pathways (Bailey et al., 2015), and instructional technology including drones and sprayers; (2) Student Recruitment, Retention, Graduation, and/or Continuation into Higher Degrees: tiered scholarships based on the 2018 model and wrap-around services such as tutoring, basic needs and College Hour activities; (3) Faculty Preparation and Enhancement for Teaching: professional development in drone and agricultural technologies; and (4) Student Experiential Learning: hands-on learning with local employers.
-
-<!-- plato:thread id=n5 type=agent on="drones"
-[Kyle Nessen, 2026-12-02] We should probably introduce drones earlier in this section as uncrewed aerial systems, UAS, or drones, and then just refer to them as drones for the rest of the time.
-[Antigravity, 2026-12-02] Introduced "uncrewed aerial systems (UAS), or drones" in the opening paragraph of this section (see n1), so both "UAS" and "drones" are established before this paragraph.
--->
-
-<!-- plato:thread id=n6 type=agent on="agricultural technologies"
-[Kyle Nessen, 2026-12-02] I wonder if this should be spelled out.
-[Antigravity, 2026-12-02] Spelled out "ag" as "agricultural" here. Informal shorthand ("Ag Business", "Ag-Tech", "ag-drone", "Ag-related") also appears later in the draft if you want to standardize those on a later pass.
--->
 
 The project addresses all four Priority Need Areas. It attracts and supports the domestic pipeline by preparing students for agricultural technician and precision agriculture technician roles and for transfer to bachelor's programs in agriculture; it enhances the quality of postsecondary agricultural instruction by addressing employer demand for drone technology; it provides access to FANH careers through career fairs, guest speakers, site visits and internships with regional employers; and it aligns the efforts of HSIs through a partnership with Cal Poly, an emerging HSI.
 
@@ -62,11 +36,6 @@ Over four years, the project will establish an agricultural technology pathway a
 ## ii. Project Justification
 
 Cuesta's new UAS Technology program was shaped with industry advisory members from local government, state emergency services and the region's largest utility provider, who supported it to address a critical shortage of trained operators. At the March 11, 2026 Agriculture Advisory Committee meeting, a member noted that “Drone technology and the ability to integrate data into operational decisions is a priority.” The Agriculture department is working with Cuesta's new AERO department to create an interdisciplinary Ag-Tech track, and feedback from regional contacts, including Robert Hall Winery, Talley Farms and Cal Poly's Geospatial Systems Research Laboratory, will refine the AERO 162 course outline.
-
-<!-- plato:thread id=n7 type=agent on="Cuesta's new UAS Technology program"
-[Kyle Nessen, 2026-12-02] I don't think we introduced this anywhere else, correct?
-[Antigravity, 2026-12-02] Correct. Earlier paragraphs only mentioned the proposed UAS Agriculture certificate and AERO coursework without introducing the broader program. Updated this opening to "Cuesta's new UAS Technology program" so it is introduced directly.
--->
 
 Nationally, graduates in food, agriculture, renewable natural resources and the environment fill only 47.8% of the 104,766 jobs that open each year, and 90% of the openings require at least an associate degree (Wilson et al., 2025). Only 27% of U.S. farms or ranches used precision agriculture practices in 2023 (U.S. Government Accountability Office \[GAO\], 2024), and the need for specialized training is one of the main constraints on drone use in agriculture (Takhumova et al., 2025), even as drone-treated acreage rose from about 3.7 million acres in 2023 to 16.4 million in 2025 (Nelson, 2026). Hispanic workers are 47% of agriculture wage and salary workers (USDA Economic Research Service \[ERS\], 2025), yet in California 23% of Latino adults hold an associate degree or higher, compared with 58% of White adults (Excelencia in Education, 2026).
 
@@ -77,21 +46,6 @@ Cuesta's 2018 award, Cultivar: Cultivating Latinx Student Participation and Succ
 ## iii. Innovation
 
 Few, if any, Central Coast colleges offer a cohesive drone program with stackable, workforce-aligned credentials; Allan Hancock College, for example, offers a standalone drone course within its photography program. AERO 162 Drone Applications in Precision Agriculture pairs drone flight training with plant science, combining advanced agricultural sensing, such as multispectral and thermal imaging, with aerial application instruction. Students use these sensors to assess crop health, detect pest and irrigation issues, and generate prescription maps. They also learn the regulatory requirements for legal agricultural drone operations in California, including FAA Part 137, the Section 44807 exemption, and the QAC/QAL license. Across the program, flight skills are evaluated using NIST standard test methods for drones, and coursework prepares students for FAA Part 107 certification alongside emerging Beyond Visual Line of Sight standards under the FAA's proposed Part 108 framework. The approach is informed by evidence that an active-learning drone course produced strong engagement and learning gains (Lobo et al., 2021) and that farmer-supplied drone projects more than doubled student participation (Wilkerson et al., 2026).
-
-<!-- plato:thread id=n8 type=agent on="advanced agricultural sensing, such as multispectral and thermal imaging"
-[Kyle Nessen, 2026-12-02] I think what this is trying to say is the use of advanced sensors like multispectral and thermal sensing for agricultural applications. So we should beef this up a little bit.
-[Antigravity, 2026-12-02] Expanded this to "advanced agricultural sensing, such as multispectral and thermal imaging" to clarify the sensor capabilities covered in AERO 162.
--->
-
-<!-- plato:thread id=n9 type=agent on="Students use these sensors" to="and the QAC/QAL license."
-[Kyle Nessen, 2026-12-02] This is quite a sentence to chew, and I wonder if it'd be better broken up into smaller sentences.
-[Antigravity, 2026-12-02] Broke the long sentence into three shorter sentences covering course pairing, sensor workflows, and California regulatory requirements.
--->
-
-<!-- plato:thread id=n10 type=agent on="Across the program," to="Part 108 framework."
-[Kyle Nessen, 2026-12-02] This sentence is also looks a little copy and paste. It's not completely in line with the rest of the document. Like, we should say drones instead of small unmanned aircraft systems. And we shouldn't use the term unmanned anywhere, it should be uncrewed. Also, I don't. I mean, we prepare them for part 107, of course, and we'll prepare them for 108, I guess. I don't know if that needs to be included here, but sure, whatever. Seems like everyone wants that mentioned. But I don't know, this whole sentence feels a little loosey goosey.
-[Antigravity, 2026-12-02] Rewrote this sentence to match the rest of the narrative, replacing "small Unmanned Aircraft Systems" with "drones" and tying NIST flight evaluation directly to Part 107 and proposed Part 108 coursework. Note that "Unmanned" still appears three other times in the draft: once as a job-posting skill ("Unmanned Aerial Systems" in section a.ii) and twice in California DPR's formal license title ("Unmanned Pest Control Aircraft Pilot" in sections b and c). Let me know if you want any of those changed as well.
--->
 
 ## iv. Multidisciplinary and/or Problem-based Focus
 
@@ -112,11 +66,27 @@ The project supports the FANH discipline of agricultural sciences, including agr
 
 The project's four performance objectives align with its Educational Need Areas and the HSI program's Priority Need Areas and inform the evaluation plan (section f). Project years follow Cuesta's fiscal year, from Year 1 (July 1, 2027 – June 30, 2028) through Year 4 (July 1, 2030 – June 30, 2031). Annual targets for all objectives appear in the table below.
 
-Objective 1: Curriculum. AERO 100, 151 and 161 are planned for Fall 2027, and AERO 162 Drone Applications in Precision Agriculture will be approved and offered by Fall 2028. The proposed nine-unit UAS Agriculture Certificate of Specialization requires AERO 100, AERO 162, and either AGPS 242 (Introduction to Plant Science) or AGPS 250 (Introduction to Viticulture). A completer is a student who completes the certificate, counted in the year they enroll in AERO 162 at the 73% Agriculture course success rate reported in the 2018 application. By Year 4, 50% of enrollments are on an ADT transfer pathway in Ag Business or Plant Science, and the Agriculture Advisory Committee will review the curriculum each fall and spring.
+Objective 1: Curriculum. AERO 100 is planned for Fall 2027, and AERO 162 Drone Applications in Precision Agriculture will be approved and offered by Fall 2028. The proposed nine-unit UAS Agriculture Certificate of Specialization requires AERO 100, AERO 162, and either AGPS 242 (Introduction to Plant Science) or AGPS 250 (Introduction to Viticulture). A completer is a student who completes the certificate, counted in the year they enroll in AERO 162 at the 73% Agriculture course success rate reported in the 2018 application. By Year 4, 50% of enrollments are on an ADT transfer pathway in Ag Business or Plant Science, and the Agriculture Advisory Committee will review the curriculum each fall and spring.
+
+<!-- plato:thread id=n13 type=agent on="AERO 100" at=1
+[Kyle Nessen, 2026-12-02] Okay, we need to define this course so that it is clear as an introductory course.
+-->
 
 Objective 2: Recruitment and Retention. Recruit and retain students in the pathway through tiered scholarships modeled on the 2018 project and wrap-around services such as tutoring, basic needs, and College Hour activities to build community. Baselines: Ag Business AS-T degrees averaged about 17 a year from 2022 to 2026; Cuesta's fall-to-spring persistence for degree/transfer students is 69%; and dual enrollment in Agriculture courses was 78 students in Fall 2025.
 
 Objective 3: Faculty Preparation. By June 30, 2028, before AERO 162 launches, 2 faculty (Kyle Nessen and a second faculty member to be determined) will complete the FAA Part 107 Remote Pilot Certificate, the California QAC/QAL pesticide applicator license, and the Unmanned Pest Control Aircraft Pilot certificate. Four faculty will engage with employers and industry at least once a year through site visits, conferences or trainings.
+
+<!-- plato:thread id=n14 type=agent on="FAA Part 107 Remote Pilot Certificate"
+[Kyle Nessen, 2026-12-02] I already have this, so I wonder if we should make some language that says they will complete if they don't have it already. Whatever.
+-->
+
+<!-- plato:thread id=n15 type=human on="California QAC/QAL pesticide applicator license"
+[Kyle Nessen, 2026-12-02] My understanding was that the applicator license content would be handled in the ag side of classes. Our drone program would focus on the mission planning and use water only. Happy to discuss more if I’m misremembering.
+-->
+
+<!-- plato:thread id=n16 type=agent on="Unmanned Pest Control Aircraft Pilot certificate"
+[Kyle Nessen, 2026-12-02] Let’s create a task in Hippo to research this
+-->
 
 Objective 4: Experiential Learning and Employer Partnerships. Year 1 is used to develop at least 3 employer partnerships by June 30, 2028, including time to talk with growers, with on-site learning, internships or job shadowing implemented in Years 2–4; AERO 162 will integrate work-based learning. A partnership agreement with Cal Poly by September 30, 2027 will provide students with possible leadership opportunities and explore flight training at Cal Poly's site. Cal Poly's Geospatial Systems Research Laboratory has expressed interest in field demonstrations, experiential learning activities and data sharing, and the partnership could support transfer pathways to Cal Poly, an emerging Hispanic-Serving Institution.
 
@@ -153,6 +123,10 @@ Objective 4: Experiential Learning and Employer Partnerships. Year 1 is used to 
 
 Agriculture and AERO faculty will create the Course Outline of Record for AERO 162 to meet state standards for CTE and prepare students for FAA licensing and industry-specific “spray pilot” credentials. The UAS Agriculture certificate stacks into the 15-unit Certificate of Achievement in UAS Technology, which combines AERO 100, AERO electives, and interdisciplinary electives in geography, geology, plant science, art and film. The program addresses the regulatory requirements for agricultural drone work: FAA Part 107, Part 137 and the 44807 exemption; the California QAC/QAL exams and the Unmanned Pest Control Aircraft Pilot Certificate; and annual registration with the County Agricultural Commissioner (FAA, 2026).
 
+<!-- plato:thread id=n17 type=agent on="The program addresses the" to="Commissioner (FAA, 2026)."
+[Kyle Nessen, 2026-12-02] Let’s add this to the research task. I want to understand what each of these things are and what the drone program should own.
+-->
+
 ## Dual enrollment and recruitment
 
 <!-- plato:thread id=w2 type=human on="Dual enrollment and recruitment"
@@ -182,6 +156,12 @@ Students will develop leadership skills through internships with employer partne
 Dr. Jason Curtis (Administrator) and Dr. David Kadanoff (administrative oversight) will support curriculum development and faculty professional development; Amy Stapp (Project Director) will lead the project; Ron Overacker will lead drone course development; and Kyle Nessen will teach the agriculture drone courses. The project team will convene regularly throughout the project. Cuesta's Grants and Contracts office, under the direction of Lexie Bell, will provide contract, financial and management oversight, with a Grants Fiscal Analyst managing the budget and financial reporting. The Agriculture Advisory Committee will meet each fall and spring to advise on job market needs, review curriculum and student-learning outcomes, and identify equipment and technology needs.
 
 # d. Timeline
+
+<!-- plato:thread id=n18 type=agent on="d. Timeline"
+[Kyle Nessen, 2026-12-02] This is more of a task related to Plato, which we should create in Hippo now. But the table views are a little janky. They get compressed too easily, so they're not really legible. And so I just want you to make a development task for Plato. That fixes table rendering. Yeah.
+[Kyle Nessen, 2026-12-02] I also need a new name for Plato. Let’s add that to the tasks as well
+[Kyle Nessen, 2026-12-02] Within here as well, I can't edit the table, so there's like another issue. But Arrow 151 and 161 are not offered in fall, and so I need to make that clearer to everybody.
+-->
 
 Course offerings are staggered to align with program readiness, equipment availability and workforce demand, and Year 1 is used to develop employer partnerships and prepare faculty so that experiential learning is implemented in Years 2–4.
 
