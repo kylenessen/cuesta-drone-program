@@ -25,6 +25,7 @@ The knowledge base behind Cuesta College's drone program curriculum. It covers t
 - [Part 108 BVLOS Rulemaking](regulations/part-108-bvlos-rulemaking.md): the pending beyond visual line of sight rule, tracked for curriculum impact.
 - [Part 137 Agricultural Operations](regulations/part-137-agricultural-operations.md): the federal spray rule, the 44807 exemption path, and the streamlined UAS certificate.
 - [California Pesticide Licensing](regulations/california-pesticide-licensing.md): DPR applicator credentials, the unmanned pilot certificate, and the county permit layer.
+- [SORA Specific Operations Risk Assessment](regulations/sora-specific-operations-risk-assessment.md): the JARUS risk method and its SAIL grades, the SORA 2.5 tables, who uses it, and how it compares with FAA approvals.
 
 ## Aeronautical Knowledge Topics
 
@@ -151,6 +152,7 @@ The program's fleet and support gear, secured, proposed, and researched.
 
 ## Analyses
 
+- [SORA and SAIL for the Drone Program](analysis/sora-and-sail-for-the-drone-program.md): what SORA means for spraying, BVLOS, the flight range agreement, and the Polaris SORA offer, with worked SAIL examples and recommendations.
 - [Applying Safety Management to the Drone Curriculum](analysis/sms-for-drone-curriculum.md) proposes a Part 5 crosswalk and recurring safety work for AERO 100, 110, and 120.
 - [Part 107 Coverage of the AERO 100 Outline](analysis/part-107-coverage-of-aero-100.md): gap analysis between the test and the approved course outline.
 - [ASPRS Recommended Reading List](analysis/asprs-recommended-reading-list.md): the nine exam preparation texts with current editions, availability, and per-text relevance for mining course ideas.

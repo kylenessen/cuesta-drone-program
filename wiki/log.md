@@ -2,6 +2,10 @@
 
 Newest first. One entry per change set: what changed and why.
 
+## 2026-12-18 (SORA and SAIL)
+
+Added [SORA Specific Operations Risk Assessment](regulations/sora-specific-operations-risk-assessment.md) and the analysis [SORA and SAIL for the Drone Program](analysis/sora-and-sail-for-the-drone-program.md). They come from a research pass prompted by a DroneLogbook announcement of a partnership with Polaris SORA, a SORA 2.5 assessment tool, which used terms the program had not defined. The regulation page reproduces the core SORA 2.5 tables from the JARUS primary text and records international adoption, including the European Union's end of SORA 2.0 on January 1, 2027. The analysis applies SORA to the program's spray, BVLOS, and flight range plans and recommends teaching SORA as a free unit without buying a tool. Refreshed the status of [Part 108 BVLOS Rulemaking](regulations/part-108-bvlos-rulemaking.md) to December 18, 2026, when there was still no final rule. Flagged rather than resolved: the worked SAIL examples are calculations, not regulator rulings, and several figures rest on sources that conflict or could not be verified, including CDPR fees, the FCC Covered List status of spray drones, and whether the DJI Agras T50 exceeds 3 m tip to tip.
+
 ## 2026-09-22 (applying SMS to drone instruction)
 
 Added [Part 5 Safety Management Systems](regulations/part-5-safety-management-systems.md), [Safety Management Systems for Drone Operations](topics/safety-management-systems.md), a [curriculum crosswalk](analysis/sms-for-drone-curriculum.md), and a [hazard review and change management lab](activities/sms-hazard-review-and-change-management.md). The proposal connects the student build, mapping, and inspection courses through hazard identification, documented risk decisions, communication, and evidence that controls work. Linked the material from the index, Part 107, decision-making, and maintenance pages.
