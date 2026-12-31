@@ -2,7 +2,7 @@
 
 This directory is a working survey of drones that can be bought new today, gathered to help choose aircraft, payloads, software and support equipment for the AERO courses. It answers the Hippo task "Research every new drone on the market for the drone program courses" and follows the list of fields in that task: price, manufacturer, type, NDAA and Blue UAS status, country of manufacture, fixed or swappable payload, lift and weight against the Part 107 55 lb limit, open or proprietary flight control, mapping software, and batteries and chargers. DJI is included for reference even though it is now hard to buy for public programs.
 
-The research was done on December 17 and 18, 2026, by Claude research agents working in two waves. Prices change quickly and many of these aircraft are quote-only, so every figure carries a source link and a date, and anything that could not be confirmed is marked UV (unverified). Treat the numbers as a planning range, not a purchase quote. The same text is saved as notes on the Hippo task, so either copy can be used.
+The first six parts were researched on December 17 and 18, 2026, by Claude research agents working in two waves. Prices change quickly and many of these aircraft are quote-only, so every figure carries a source link and a date, and anything that could not be confirmed is marked UV (unverified). Treat the numbers as a planning range, not a purchase quote. The same text is saved as notes on the Hippo task, so either copy can be used.
 
 Two regulatory facts frame everything here. On December 22, 2025, the FCC added foreign-made drones to its Covered List, so no new foreign models can receive equipment authorization, although models authorized before that date can still be sold. The exemption for Blue UAS and Buy American aircraft currently runs to January 1, 2028. Part 1 explains both, along with the American Security Drone Act and the pending docket that could extend the Covered List to spray, thermal, LiDAR and dock systems.
 
@@ -20,6 +20,14 @@ Two regulatory facts frame everything here. On December 22, 2025, the FCC added 
 
 [Part 6](06-spray-program-costs.md) prices a complete spray-drone training setup beyond the airframe: generators, batteries, mixing and trailers, three sample kits, the FAA and California DPR credentials a student would need, training courses, insurance, and what other colleges have done.
 
-## What is not done yet
+## Aircraft teaching references
 
-Per-aircraft spec sheet pages and downloaded manufacturer brochures are not in this directory yet. The task also describes a later phase that would turn this survey into a structured database an agent can read, with a website for browsing it. The tables in these files are laid out so that step can draw from them directly.
+These classroom notes link to manufacturer specifications checked December 30, 2026. Prices are planning figures. Local availability, grant eligibility and purchasing approval remain unverified.
+
+| Aircraft | Teaching use | Detail to check |
+|---|---|---|
+| [Robolink CoDrone EDU](aircraft/codrone-edu.md) | Measuring sensor error | Standard and JROTC editions have different origins and accessories. |
+| [Bitcraze Crazyflie 2.1+](aircraft/crazyflie-2-1-plus.md) | Interpreting accelerometer data | The computer radio is a separate item. |
+| [WingtraRAY with MAP61](aircraft/wingtraray-map61.md) | Comparing image resolution and area coverage | The reseller's base PPK bundle excludes the camera. |
+
+The remaining aircraft still need individual pages. Manufacturer documents are linked at their source. A searchable database and website remain future ideas.
